@@ -52,9 +52,14 @@ Example (with error-handling omitted):
     rows2, E := db.Query(str0);
 
 The output of the query-string build-command is:
-    SELECT "h"."time" AS "time", "h"."gm",
-        "round"((("h"."gm") * ("i"."kj_kg")) / (1000.0)) AS "kJ", "i"."sname" AS "food type",
-        "i"."kj_kg" AS "kJ/kg", "i"."index" AS "info"
+    SELECT "h"."time" AS "time",
+        "h"."gm",
+        "round"((("h"."gm") * ("i"."kj_kg")) / (1000.0)) AS "kJ",
+        "i"."sname" AS "food type",
+        "i"."kj_kg" AS "kJ/kg",
+        "i"."index" AS "info"
     FROM "food_hist" AS "h", "food_info" AS "i"
-    WHERE (("h"."type") = ("i"."index")) and ((("h"."time") >= (1504188000)) and (("h"."time") < (1504274400)))
+    WHERE (("h"."type") = ("i"."index")) 
+        and ((("h"."time") >= (1504188000))
+        and (("h"."time") < (1504274400)))
     ORDER BY "h"."time";
