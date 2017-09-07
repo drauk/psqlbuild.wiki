@@ -1,4 +1,5 @@
 Go package: '''psqlbuild'''.<br>
+Imports packages '''s2list''', '''elist'''.<br>
 Dr. Alan U. Kennington.
 
 A Go-package to build PostgreSQL query strings safely and conveniently.
