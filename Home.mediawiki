@@ -1,3 +1,6 @@
+Go package: '''psqlbuild'''.<br>
+Dr. Alan U. Kennington.
+
 A Go-package to build PostgreSQL query strings safely and conveniently.
 
 This Go-package is a work-in-progress. It isn't really ready to use yet. But it does work as designed though!
